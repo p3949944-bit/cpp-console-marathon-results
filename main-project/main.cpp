@@ -1,7 +1,11 @@
 #include <iostream>
 
+using namespace std;
+
 int main()
 {
-    std::cout << "Hello\n";
+    cout << "Laboratory work #8. GIT\n";
+    cout << "Variant #1.  Marathon Results\n";
+    cout << "Author: Pavel Arhireev\n";
     return 0;
 }
