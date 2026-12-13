@@ -1,5 +1,5 @@
 #ifndef MARATHON_RESULTS_H
-#define BOOK_SUBSCRIPTION_H
+#define MARATHON_RESULTS_H 
 
 #include "constants.h"
 
