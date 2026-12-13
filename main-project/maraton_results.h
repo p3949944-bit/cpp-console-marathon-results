@@ -30,5 +30,4 @@ struct marathon_results
     date finish;
     char cloube[MAX_STRING_SIZE];
 };
-
 #endif
